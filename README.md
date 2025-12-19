@@ -2,6 +2,12 @@
 
 A professional order execution engine that processes market orders with DEX routing and real-time WebSocket status updates. The system routes orders to the best DEX (Raydium or Meteora) based on price and liquidity comparison.
 
+## 🔗 Links
+
+- **GitHub Repository**: [https://github.com/aminaamnu/order-execution-engine](https://github.com/aminaamnu/order-execution-engine)
+- **README File**: [https://github.com/aminaamnu/order-execution-engine/blob/main/README.md](https://github.com/aminaamnu/order-execution-engine/blob/main/README.md)
+- **Demo Video**: [https://youtu.be/e98wNvk5UpA](#) *(https://youtu.be/e98wNvk5UpA)*
+
 ## 🎯 Order Type Choice: Market Orders
 
 **Why Market Orders?**
@@ -347,11 +353,17 @@ Import the Postman collection (`postman_collection.json`) into Postman or Insomn
 
 ## 🎥 Demo Video
 
-[Link to YouTube video demonstrating:
-- Order submission
-- WebSocket status updates
-- Concurrent order processing
-- DEX routing decisions]
+**YouTube Video**: [Watch the Demo](https://youtube.com/watch?v=YOUR_VIDEO_ID) *(Replace with your actual video link)*
+
+The demo video demonstrates:
+- ✅ Order submission via POST endpoint
+- ✅ WebSocket status updates (pending → routing → building → submitted → confirmed)
+- ✅ Concurrent order processing (3-5 orders simultaneously)
+- ✅ DEX routing decisions shown in logs/console
+
+**📹 Video Guide**: See `VIDEO_GUIDE.md` for detailed instructions on creating the demo video, including helper scripts for submitting multiple orders.
+- ✅ Queue processing multiple orders
+- ✅ Design decisions and architecture overview
 
 ## 📄 License
 

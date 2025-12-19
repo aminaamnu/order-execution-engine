@@ -14,7 +14,7 @@ export function getPostgresPool(): Pool {
       connectionString,
       max: 20,
       idleTimeoutMillis: 30000,
-      connectionTimeoutMillis: 2000,
+      connectionTimeoutMillis: 10000, // Increased to 10 seconds
     });
 
     pgPool.on('error', (err) => {
